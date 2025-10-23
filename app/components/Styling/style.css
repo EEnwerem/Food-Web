@@ -1,0 +1,32 @@
+/* --- Scrollbar Track (outer line) --- */
+.swiper-scrollbar {
+  background: #e5e7eb; /* gray-200 */
+  border-radius: 9999px;
+  height: 8px !important;
+  position: relative;
+  margin-top: 12px;
+  transition: all 0.3s ease;
+}
+
+/* --- Scrollbar Inner Fill (colored line) --- */
+.swiper-scrollbar-drag {
+  background: linear-gradient(90deg, #ec4899, #f472b6); /* pink gradient */
+  border-radius: 9999px;
+  position: relative;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+/* --- Draggable Knob (circle at the tip) --- */
+.swiper-scrollbar-drag::after {
+  content: "";
+  position: absolute;
+  right: -7px; /* at the end of drag */
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: white;
+  border: 3px solid #ec4899;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+}
