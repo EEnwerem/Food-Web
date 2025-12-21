@@ -14,8 +14,8 @@ const Explore = () => {
     
     
         <div className="flex flex-col items-center justify-center w-full py-10 pb-10 bg-white">
-            <div className="w-full flex flex-col p-10 justify-center items-center">
-                <h1 className="text-4xl font-semibold">Explore <span className="text-red-500">Instructors</span></h1>
+            <div className="sm:w-[70%] w-full flex flex-col p-10 justify-center items-center">
+                <h1 className="sm:text-4xl text-2xl font-semibold">Explore <span className="text-red-500">Instructors</span></h1>
                 <p className="text-center text-[12px] sm:text-[14px]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam deserunt expedita et eum culpa ullam repudiandae temporibus veniam quas? 
                    Qui rem quas repellendus eum atque amet excepturi quidem debitis quis?
                    </p>

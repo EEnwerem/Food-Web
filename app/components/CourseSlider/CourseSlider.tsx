@@ -15,16 +15,16 @@ import Image4 from "@/public/image4.jpeg"
 import { MdTimer } from "react-icons/md";
 import { FiShare } from "react-icons/fi";
 import { GiToolbox } from "react-icons/gi";
+import Link from "next/link";
 
 const CourseSlider = () => {
     const prevRef = useRef(null);
     const nextRef = useRef(null);
   return (
-    <div>
-        <div className="w-full h-100 mt-150 pb-130 sm:mt-0 sm:px-20 px-10 py-10">
-      {/* Header with navigation */}
+    <div id="course">
+        <div className="w-full h-100 mt-150 pb-130 sm:mt-0 sm:px-20 px-7 py-10">
       <div className="flex justify-between items-center mb-6">
-        <h2 className="text-2xl font-semibold">Pick a <span className="text-red-500">color</span> and get started your learning</h2>
+        <h2 className="text-2xl font-semibold">Pick a <span className="text-red-500">course</span> and get started in your learning</h2>
         <div className="flex gap-2">
           <button
             ref={prevRef}
@@ -60,9 +60,9 @@ const CourseSlider = () => {
           1024: { slidesPerView: 3 },
         }}
       >
-        {/* ✅ Each card is just a div — add as many as you want */}
-        <SwiperSlide>
-          <div className="bg-white sm:w-90 w-full  h-100 flex items-center flex-col rounded-2xl shadow-xl mb-20 overflow-hidden p-5">
+       <SwiperSlide>
+       <Link href="https://youtu.be/4lBwq59ikiE?si=y_PpVOnEgMOj_Am9">
+          <div className="bg-white sm:w-80 w-full  h-100 flex items-center flex-col rounded-2xl shadow-xl mb-20 overflow-hidden p-5 hover:scale-95 duration-300 cursor-pointer">
             <div className="relative h-50 w-full bg-red-500 rounded-2xl">
              <Image src={Image1} alt="" className=" flex h-full -w-full object-cover rounded-2xl" />
               <span className="absolute top-40 left-3 bg-red-600 text-white text-sm px-3 py-1 rounded-full">
@@ -101,10 +101,13 @@ const CourseSlider = () => {
                 </p>
             </div>
           </div>
+</Link> 
         </SwiperSlide>
 
+
         <SwiperSlide>
-          <div className="bg-white sm:w-90 w-full  h-100 flex items-center flex-col rounded-2xl shadow-xl mb-20 overflow-hidden p-5">
+       <Link href="https://youtu.be/4lBwq59ikiE?si=y_PpVOnEgMOj_Am9">
+          <div className="bg-white sm:w-80 w-full  h-100 flex items-center flex-col rounded-2xl shadow-xl mb-20 overflow-hidden p-5 hover:scale-95 duration-300 cursor-pointer">
             <div className="relative h-50 w-full bg-red-500 rounded-2xl">
              <Image src={Image4} alt="" className=" flex h-full -w-full object-cover rounded-2xl" />
               <span className="absolute top-40 left-3 bg-red-600 text-white text-sm px-3 py-1 rounded-full">
@@ -143,11 +146,12 @@ const CourseSlider = () => {
                 </p>
             </div>
           </div>
+          </Link>
         </SwiperSlide>
 
-
         <SwiperSlide>
-          <div className="bg-white sm:w-90 w-full h-100 flex items-center flex-col rounded-2xl shadow-xl mb-20 overflow-hidden p-5">
+       <Link href="https://youtu.be/9aR3DOSpj78?si=6y9b-ObYu136RMgg">
+          <div className="bg-white sm:w-80 w-full h-100 flex items-center flex-col rounded-2xl shadow-xl mb-20 overflow-hidden p-5 hover:scale-95 duration-300 cursor-pointer">
             <div className="relative h-50 w-full bg-red-500 rounded-2xl">
              <Image src={Image3} alt="" className=" flex h-full -w-full object-cover rounded-2xl" />
               <span className="absolute top-40 left-3 bg-red-600 text-white text-sm px-3 py-1 rounded-full">
@@ -186,11 +190,12 @@ const CourseSlider = () => {
                 </p>
             </div>
           </div>
+          </Link>
         </SwiperSlide>
 
-
         <SwiperSlide>
-          <div className="bg-white sm:w-90 w-full  h-100 flex items-center flex-col rounded-2xl shadow-xl mb-20 overflow-hidden p-5">
+       <Link href="https://youtu.be/RaLzxZryEoA?si=1Y21gHo7fGTAty-T">
+          <div className="bg-white sm:w-80 w-full  h-100 flex items-center flex-col rounded-2xl shadow-xl mb-20 overflow-hidden p-5 hover:scale-95 duration-300 cursor-pointer">
             <div className="relative h-50 w-full bg-red-500 rounded-2xl">
              <Image src={Image2} alt="" className=" flex h-full -w-full object-cover rounded-2xl" />
               <span className="absolute top-40 left-3 bg-red-600 text-white text-sm px-3 py-1 rounded-full">
@@ -229,11 +234,12 @@ const CourseSlider = () => {
                 </p>
             </div>
           </div>
+          </Link>
         </SwiperSlide>
 
-
         <SwiperSlide>
-          <div className="bg-white sm:w-90 w-full h-100 flex items-center flex-col rounded-2xl shadow-xl mb-20 overflow-hidden p-5">
+       <Link href="https://youtu.be/Idi8beij1SA?si=mzJUX57Gu_FPMHok">
+          <div className="bg-white sm:w-80 w-full h-100 flex items-center flex-col rounded-2xl shadow-xl mb-20 overflow-hidden p-5 hover:scale-95 duration-300 cursor-pointer">
             <div className="relative h-50 w-full bg-red-500 rounded-2xl">
              <Image src={Image1} alt="" className=" flex h-full -w-full object-cover rounded-2xl" />
               <span className="absolute top-40 left-3 bg-red-600 text-white text-sm px-3 py-1 rounded-full">
@@ -272,6 +278,7 @@ const CourseSlider = () => {
                 </p>
             </div>
           </div>
+          </Link>
         </SwiperSlide>
 
       </Swiper>

@@ -24,3 +24,46 @@ body {
   color: var(--background);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.flow-animation {
+  width: 90%;
+  height: 100%;
+  object-fit: contain;
+  /* background-color: black; */
+  animation: flow 5s linear infinite;
+  position: relative;
+  /* z-index: 10;  */
+}
+
+@keyframes flow {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-40px);
+  }
+}
+
+@keyframes scrollX {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.scroll-container:hover scroll-track {
+  animation-play-state: paused;
+}
+
+.fade-sides {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    white 0%,
+    rgba(255, 255, 255, 0) 15% rgba(255, 255, 255, 0) 85% white 100%
+  );
+}
