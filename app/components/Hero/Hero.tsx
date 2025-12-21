@@ -9,7 +9,7 @@ const Hero = () => {
         <button className='h-9 w-23 bg-red-400 rounded-xl' data-aos="fade-left">
             <h1 className='text-red-800'>You can</h1>
         </button>
-        <h1 className='sm:text-6xl  text-3xl w-full font-bold' data-aos="fade-up">Learn to cook like a pro from the world's best chefs.</h1>
+        <h1 className='sm:text-6xl text-3xl w-full font-bold' data-aos="fade-up">Learn to cook like a pro from chef&apos;s kitchen</h1>
            <p className='text-[14px]' data-aos="fade-up" >Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt possimus ea quam a. Inventore, optio rerum alias accusamus deleniti 
            cupiditate officia quod incidunt necessitatibus temporibus facere ab iusto beatae quas!
            </p>
